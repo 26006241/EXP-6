@@ -1,4 +1,4 @@
-# EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
+<img width="990" height="1393" alt="image" src="https://github.com/user-attachments/assets/efac1196-7d46-4f3f-9357-1608cf468181" /># EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
 | Akashwaran M | | 26006241 | |
 |---|---|---|---|
@@ -47,7 +47,7 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-<img width="1600" height="1240" alt="WhatsApp Image 2026-12-06 at 00 38 11" src="https://github.com/user-attachments/assets/bdcdab75-a50d-4b11-8635-93bde47c0514" />
+<img width="990" height="1393" alt="image" src="https://github.com/user-attachments/assets/f6a5f769-ae54-4cab-8f0c-69e8ef5c9bb0" />
 
 
 **Figure 1:** LVDT – construction and circuit diagram
@@ -114,7 +114,8 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### Displacement vs output voltage (positive and negative directions)
 
-<img width="946" height="1335" alt="WhatsApp Image 2026-12-06 at 00 51 05" src="https://github.com/user-attachments/assets/2a11860c-7504-4c1e-9f47-536daf4f1c8d" />
+<img width="1016" height="1511" alt="image" src="https://github.com/user-attachments/assets/c9162962-3bd1-478f-a581-e76ae7fa7921" />
+
 
 
 **Figure 4:** LVDT characteristics
